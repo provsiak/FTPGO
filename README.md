@@ -1,2 +1,6 @@
 # FTPGO
-FTPGO — Official website, Windows client, documentation and support.
+Official website, documentation and Windows releases.
+
+https://provsiak.github.io/FTPGO/
+
+Support: provsiak.apps@gmail.com
